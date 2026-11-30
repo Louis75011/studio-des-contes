@@ -1,0 +1,176 @@
+/* Studio des contes - feuille de style (maquette Arx Systema) */
+:root {
+  --papier: #fbf6e9;
+  --papier-2: #f3ead3;
+  --encre: #22307a;      /* bleu du titre de couverture */
+  --encre-2: #3b4aa0;
+  --foret: #2f5d3a;      /* vert du dos de couverture */
+  --ocre: #e3b23c;       /* pull de Max */
+  --ciel: #9cc9e6;
+  --roux: #c46a3a;       /* la vache */
+  --texte: #2a2a2a;
+  --doux: #5b5b5b;
+  --rayon: 14px;
+  --ombre: 0 10px 30px rgba(34, 48, 122, .12);
+  --titre: "Delius", "Comic Neue", system-ui, sans-serif;
+  --corps: "EB Garamond", Garamond, Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--corps);
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--texte);
+  background: var(--papier);
+}
+img { max-width: 100%; display: block; }
+a { color: var(--encre); }
+h1, h2, h3 { font-family: var(--titre); color: var(--encre); line-height: 1.2; margin: 0 0 .6em; }
+h1 { font-size: clamp(2rem, 6vw, 3.4rem); }
+h2 { font-size: clamp(1.6rem, 4vw, 2.3rem); }
+h3 { font-size: 1.25rem; }
+p { margin: 0 0 1em; }
+.conteneur { width: min(1100px, 92vw); margin: 0 auto; }
+.etroit { width: min(760px, 92vw); margin: 0 auto; }
+
+/* Bandeau Noël */
+.bandeau {
+  background: var(--foret);
+  color: #fff;
+  text-align: center;
+  font-family: var(--titre);
+  font-size: .98rem;
+  padding: .55rem 1rem;
+}
+.bandeau a { color: var(--ocre); font-weight: 700; }
+
+/* En-tête */
+.entete {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(251, 246, 233, .94);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--papier-2);
+}
+.entete .conteneur { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem 0; }
+.logo { font-family: var(--titre); font-size: 1.35rem; color: var(--encre); text-decoration: none; display: flex; align-items: center; gap: .5rem; }
+.logo span { color: var(--foret); }
+.nav { display: flex; gap: 1.2rem; align-items: center; font-family: var(--titre); font-size: 1rem; }
+.nav a { text-decoration: none; }
+.nav a:hover { text-decoration: underline; }
+@media (max-width: 760px) { .nav a:not(.bouton) { display: none; } }
+
+/* Boutons */
+.bouton {
+  display: inline-block;
+  font-family: var(--titre);
+  background: var(--encre);
+  color: #fff !important;
+  text-decoration: none;
+  padding: .75rem 1.4rem;
+  border-radius: 999px;
+  border: 2px solid var(--encre);
+  transition: transform .15s ease, background .15s ease;
+}
+.bouton:hover { transform: translateY(-2px); background: var(--encre-2); }
+.bouton.clair { background: transparent; color: var(--encre) !important; }
+.bouton.ocre { background: var(--ocre); border-color: var(--ocre); color: var(--encre) !important; }
+.bouton.petit { padding: .45rem 1rem; font-size: .95rem; }
+
+/* Héros */
+.heros { padding: clamp(2.5rem, 7vw, 5rem) 0; position: relative; overflow: hidden; }
+.heros .conteneur { display: grid; grid-template-columns: 1.1fr .9fr; gap: 3rem; align-items: center; }
+@media (max-width: 860px) { .heros .conteneur { grid-template-columns: 1fr; } }
+.surtitre { font-family: var(--titre); color: var(--foret); letter-spacing: .02em; margin-bottom: .4rem; }
+.accroche { font-size: 1.3rem; color: var(--doux); font-style: italic; }
+.actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.5rem; }
+.prix { font-family: var(--titre); font-size: 1.1rem; color: var(--encre); margin-top: 1rem; }
+.prix strong { font-size: 1.7rem; }
+
+/* Couverture en attente (emplacement réservé) */
+.couverture {
+  aspect-ratio: 3 / 4;
+  max-width: 380px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, #fffdf6 0 34%, var(--ciel) 34% 52%, #8fbf7a 52% 70%, #6aa6d6 70% 100%);
+  border-radius: 6px 14px 14px 6px;
+  box-shadow: var(--ombre), inset 10px 0 0 rgba(0,0,0,.05);
+  padding: 1.4rem 1.2rem;
+  text-align: center;
+  font-family: var(--titre);
+  color: var(--encre);
+  position: relative;
+  transform: rotate(-2deg);
+}
+.couverture .t1 { font-size: 1.75rem; line-height: 1.05; }
+.couverture .t2 { font-size: .8rem; margin-top: .5rem; }
+.couverture .t3 { font-size: .95rem; }
+.couverture .attente {
+  position: absolute; left: 50%; bottom: 1.2rem; transform: translateX(-50%);
+  background: rgba(255,255,255,.85); color: var(--doux);
+  font-family: var(--corps); font-style: italic; font-size: .85rem;
+  padding: .3rem .7rem; border-radius: 999px; white-space: nowrap;
+}
+
+.emplacement {
+  background: repeating-linear-gradient(45deg, var(--papier-2) 0 12px, #efe3c4 12px 24px);
+  border: 2px dashed #d8c79b;
+  border-radius: var(--rayon);
+  display: grid; place-items: center;
+  color: var(--doux); font-style: italic; text-align: center;
+  padding: 1rem; min-height: 220px;
+}
+
+/* Sections */
+section { padding: clamp(2.5rem, 6vw, 4.5rem) 0; }
+.fond-2 { background: var(--papier-2); }
+.fond-encre { background: var(--encre); color: #fff; }
+.fond-encre h2, .fond-encre h3 { color: #fff; }
+.grille-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center; }
+.grille-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+@media (max-width: 860px) { .grille-2, .grille-3 { grid-template-columns: 1fr; } }
+.carte {
+  background: #fff;
+  border-radius: var(--rayon);
+  padding: 1.5rem;
+  box-shadow: var(--ombre);
+}
+.carte h3 { margin-top: .2rem; }
+.pastille { font-size: 1.8rem; }
+
+/* Lecteur d'extrait */
+.lecteur { background: #fff; border-radius: var(--rayon); padding: 1.4rem; box-shadow: var(--ombre); }
+.lecteur audio { width: 100%; margin-top: .6rem; }
+.note { font-size: .95rem; color: var(--doux); font-style: italic; }
+
+/* Distribution */
+.distribution { columns: 2; column-gap: 2rem; padding-left: 1.1rem; }
+@media (max-width: 600px) { .distribution { columns: 1; } }
+
+/* Commande */
+.commande { display: grid; grid-template-columns: 1.2fr .8fr; gap: 2rem; }
+@media (max-width: 860px) { .commande { grid-template-columns: 1fr; } }
+.tableau-prix { width: 100%; border-collapse: collapse; font-size: 1.05rem; }
+.tableau-prix td { padding: .55rem 0; border-bottom: 1px dashed #d8c79b; }
+.tableau-prix td:last-child { text-align: right; font-family: var(--titre); color: var(--encre); }
+.tableau-prix tr.total td { font-weight: 700; border-bottom: none; font-size: 1.15rem; }
+
+/* Épisodes */
+.episodes { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.episode { background: #fff; border-radius: var(--rayon); padding: 1rem 1.2rem; box-shadow: var(--ombre); }
+.episode h3 { margin: 0 0 .4rem; font-size: 1.1rem; }
+.episode audio { width: 100%; }
+
+/* Pied de page */
+.pied { background: var(--foret); color: #eef3ea; padding: 2.5rem 0; font-size: 1rem; }
+.pied a { color: #fff; }
+.pied .conteneur { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem; }
+.pied .credit { font-size: .85rem; opacity: .8; }
+
+/* Pages de texte */
+.page-texte { padding: 3rem 0 4rem; }
+.page-texte h2 { font-size: 1.4rem; margin-top: 2rem; }
+.a-completer { background: #fff3c4; padding: 0 .3rem; border-radius: 4px; }
+@media (max-width: 860px) { .couverture { max-width: 250px; } .heros .conteneur > div:last-child { order: -1; } }
