@@ -1,0 +1,144 @@
+/* Studio des contes - maquette 2 "La veillée" (Arx Systema)
+   Tout est limité à .sdc2 : le fichier peut être collé tel quel dans
+   Apparence > Personnaliser > CSS additionnel de WordPress sans toucher au thème. */
+.sdc2 {
+  --nuit: #14183a;
+  --nuit-2: #1d2352;
+  --lune: #fff6dc;
+  --creme: #fbf4e2;
+  --ocre: #e3b23c;
+  --ciel: #9cc9e6;
+  --foret: #2f5d3a;
+  --roux: #c46a3a;
+  --texte: #2b2b3a;
+  --doux: #5f6075;
+  --rayon: 22px;
+  --titre: "Fraunces", Georgia, serif;
+  --corps: "Nunito", system-ui, sans-serif;
+  font-family: var(--corps);
+  font-size: 1.08rem;
+  line-height: 1.65;
+  color: var(--texte);
+  background: var(--creme);
+}
+.sdc2 *, .sdc2 *::before, .sdc2 *::after { box-sizing: border-box; }
+.sdc2 img { max-width: 100%; display: block; }
+.sdc2 a { color: var(--nuit-2); }
+.sdc2 h1, .sdc2 h2, .sdc2 h3 { font-family: var(--titre); color: var(--nuit); line-height: 1.15; margin: 0 0 .55em; font-weight: 700; }
+.sdc2 h1 { font-size: clamp(2.3rem, 7vw, 4.2rem); }
+.sdc2 h2 { font-size: clamp(1.7rem, 4.5vw, 2.6rem); }
+.sdc2 h3 { font-size: 1.25rem; }
+.sdc2 p { margin: 0 0 1em; }
+.sdc2 .conteneur { width: min(1100px, 92%); margin: 0 auto; }
+.sdc2 .etroit { width: min(760px, 92%); margin: 0 auto; }
+
+/* Bandeau */
+.sdc2 .bandeau { background: var(--ocre); color: var(--nuit); text-align: center; font-weight: 700; font-size: .95rem; padding: .5rem 1rem; }
+.sdc2 .bandeau a { color: var(--nuit); text-decoration-thickness: 2px; }
+
+/* En-tête (sur fond nuit) */
+.sdc2 .entete { position: sticky; top: 0; z-index: 10; background: rgba(20, 24, 58, .96); backdrop-filter: blur(6px); }
+.sdc2 .entete .conteneur { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .75rem 0; }
+.sdc2 .logo { font-family: var(--titre); font-weight: 700; font-size: 1.3rem; color: var(--lune); text-decoration: none; display: flex; align-items: center; gap: .5rem; }
+.sdc2 .logo span { color: var(--ocre); }
+.sdc2 .nav { display: flex; gap: 1.2rem; align-items: center; font-weight: 600; font-size: .98rem; }
+.sdc2 .nav a { color: var(--lune); text-decoration: none; }
+.sdc2 .nav a:hover { color: var(--ocre); }
+@media (max-width: 760px) { .sdc2 .nav a:not(.bouton) { display: none; } }
+
+/* Boutons */
+.sdc2 .bouton { display: inline-block; font-family: var(--corps); font-weight: 700; background: var(--ocre); color: var(--nuit) !important; text-decoration: none; padding: .8rem 1.5rem; border-radius: 14px; border: 2px solid var(--ocre); box-shadow: 0 4px 0 rgba(0,0,0,.18); transition: transform .12s ease, box-shadow .12s ease; }
+.sdc2 .bouton:hover { transform: translateY(2px); box-shadow: 0 2px 0 rgba(0,0,0,.18); }
+.sdc2 .bouton.clair { background: transparent; color: var(--lune) !important; border-color: var(--lune); box-shadow: none; }
+.sdc2 .bouton.nuit { background: var(--nuit); border-color: var(--nuit); color: var(--lune) !important; }
+.sdc2 .bouton.ocre { background: var(--ocre); }
+.sdc2 .bouton.petit { padding: .45rem 1rem; font-size: .92rem; box-shadow: none; }
+.sdc2 .actions { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 1.6rem; }
+
+/* Héros nocturne */
+.sdc2 .heros { position: relative; overflow: hidden; color: var(--lune); padding: clamp(3rem, 8vw, 6rem) 0 clamp(4rem, 9vw, 7rem);
+  background:
+    radial-gradient(2px 2px at 12% 22%, #fff 50%, transparent 52%),
+    radial-gradient(1.5px 1.5px at 30% 60%, #fff 50%, transparent 52%),
+    radial-gradient(2px 2px at 64% 18%, #fff 50%, transparent 52%),
+    radial-gradient(1.5px 1.5px at 82% 48%, #fff 50%, transparent 52%),
+    radial-gradient(2px 2px at 92% 12%, #fff 50%, transparent 52%),
+    radial-gradient(circle at 85% 20%, rgba(227,178,60,.28), transparent 40%),
+    linear-gradient(180deg, var(--nuit) 0%, var(--nuit-2) 100%); }
+.sdc2 .heros::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 60px; background: var(--creme); clip-path: ellipse(60% 100% at 50% 100%); }
+.sdc2 .heros .conteneur { position: relative; z-index: 1; display: grid; grid-template-columns: 1.15fr .85fr; gap: 3rem; align-items: center; }
+@media (max-width: 860px) { .sdc2 .heros .conteneur { grid-template-columns: 1fr; } }
+.sdc2 .heros h1 { color: var(--lune); }
+.sdc2 .heros h1 em { color: var(--ocre); font-style: italic; }
+.sdc2 .surtitre { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .82rem; color: var(--ocre); margin-bottom: .6rem; }
+.sdc2 .accroche { font-size: 1.25rem; color: #e8e6f4; }
+.sdc2 .prix { font-family: var(--titre); font-size: 1.15rem; color: var(--lune); margin-top: 1rem; }
+.sdc2 .prix strong { font-size: 2rem; color: var(--ocre); }
+
+/* Couverture en attente */
+.sdc2 .couverture { aspect-ratio: 3 / 4; max-width: 360px; margin: 0 auto; background: linear-gradient(180deg, #fffdf6 0 34%, var(--ciel) 34% 52%, #8fbf7a 52% 70%, #6aa6d6 70% 100%); border-radius: 8px 20px 20px 8px; box-shadow: 0 24px 50px rgba(0,0,0,.45), inset 10px 0 0 rgba(0,0,0,.06); padding: 1.4rem 1.2rem; text-align: center; font-family: var(--titre); color: #22307a; position: relative; transform: rotate(2.5deg); }
+.sdc2 .couverture .t1 { font-size: 1.7rem; line-height: 1.05; font-weight: 700; }
+.sdc2 .couverture .t2 { font-size: .78rem; margin-top: .5rem; }
+.sdc2 .couverture .t3 { font-size: .95rem; }
+.sdc2 .couverture .attente { position: absolute; left: 50%; bottom: 1.2rem; transform: translateX(-50%); background: rgba(255,255,255,.9); color: var(--doux); font-family: var(--corps); font-style: italic; font-size: .82rem; padding: .3rem .7rem; border-radius: 999px; white-space: nowrap; }
+@media (max-width: 860px) { .sdc2 .couverture { max-width: 240px; } .sdc2 .heros .conteneur > div:last-child { order: -1; } }
+
+/* Sections */
+.sdc2 section { padding: clamp(2.8rem, 6vw, 4.8rem) 0; }
+.sdc2 .fond-nuit { background: var(--nuit); color: var(--lune); }
+.sdc2 .fond-nuit h2, .sdc2 .fond-nuit h3 { color: var(--lune); }
+.sdc2 .fond-lune { background: var(--lune); }
+.sdc2 .grille-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center; }
+.sdc2 .grille-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+@media (max-width: 860px) { .sdc2 .grille-2, .sdc2 .grille-3 { grid-template-columns: 1fr; } }
+
+/* Cartes "étiquette" */
+.sdc2 .carte { background: #fff; border-radius: var(--rayon); padding: 1.6rem; border: 2px solid #efe3bb; box-shadow: 0 10px 0 -4px #efe3bb; }
+.sdc2 .carte h3 { margin-top: .2rem; }
+.sdc2 .pastille { width: 54px; height: 54px; display: grid; place-items: center; font-size: 1.7rem; background: var(--lune); border-radius: 50%; margin-bottom: .6rem; border: 2px solid var(--ocre); }
+
+/* Trois gestes : scanner, écouter, suivre */
+.sdc2 .gestes { counter-reset: geste; list-style: none; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+@media (max-width: 860px) { .sdc2 .gestes { grid-template-columns: 1fr; } }
+.sdc2 .gestes li { counter-increment: geste; position: relative; padding: 1.4rem 1.4rem 1.4rem 4.2rem; background: var(--nuit-2); border-radius: var(--rayon); color: #e8e6f4; }
+.sdc2 .gestes li::before { content: counter(geste); position: absolute; left: 1.1rem; top: 1.2rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--ocre); color: var(--nuit); font-family: var(--titre); font-weight: 700; display: grid; place-items: center; }
+.sdc2 .gestes strong { display: block; color: var(--lune); font-family: var(--titre); font-size: 1.1rem; }
+
+/* Emplacements */
+.sdc2 .emplacement { background: repeating-linear-gradient(45deg, #f3ead3 0 12px, #efe3c4 12px 24px); border: 2px dashed #d8c79b; border-radius: var(--rayon); display: grid; place-items: center; color: var(--doux); font-style: italic; text-align: center; padding: 1rem; min-height: 240px; }
+
+/* Lecteur */
+.sdc2 .lecteur { background: #fff; color: var(--texte); border-radius: var(--rayon); padding: 1.5rem; border: 2px solid #efe3bb; }
+.sdc2 .lecteur audio { width: 100%; margin-top: .6rem; }
+.sdc2 .note { font-size: .93rem; color: var(--doux); font-style: italic; }
+.sdc2 .fond-nuit .note { color: #bdbbd6; }
+
+/* Distribution */
+.sdc2 .distribution { columns: 2; column-gap: 2rem; padding-left: 1.1rem; margin: 0; }
+@media (max-width: 600px) { .sdc2 .distribution { columns: 1; } }
+
+/* Commande : billet */
+.sdc2 .commande { display: grid; grid-template-columns: 1.2fr .8fr; gap: 2rem; }
+@media (max-width: 860px) { .sdc2 .commande { grid-template-columns: 1fr; } }
+.sdc2 .billet { background: #fff; border-radius: var(--rayon); padding: 1.8rem; border: 3px dashed var(--ocre); }
+.sdc2 .tableau-prix { width: 100%; border-collapse: collapse; font-size: 1.05rem; }
+.sdc2 .tableau-prix td { padding: .55rem 0; border-bottom: 1px dashed #d8c79b; }
+.sdc2 .tableau-prix td:last-child { text-align: right; font-family: var(--titre); font-weight: 700; color: var(--nuit); }
+.sdc2 .tableau-prix tr.total td { font-weight: 700; border-bottom: none; font-size: 1.2rem; }
+
+/* Épisodes */
+.sdc2 .episodes { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: 1rem; }
+.sdc2 .episode { background: #fff; border-radius: var(--rayon); padding: 1rem 1.2rem; border: 2px solid #efe3bb; }
+.sdc2 .episode h3 { margin: 0 0 .4rem; font-size: 1.1rem; }
+.sdc2 .episode audio { width: 100%; }
+
+/* Pied */
+.sdc2 .pied { background: var(--nuit); color: #d9d7ec; padding: 2.5rem 0; font-size: .98rem; }
+.sdc2 .pied a { color: var(--ocre); }
+.sdc2 .pied .conteneur { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem; }
+.sdc2 .pied .credit { font-size: .85rem; opacity: .85; }
+
+/* Pages de texte */
+.sdc2 .page-texte { padding: 3rem 0 4rem; }
+.sdc2 .page-texte h2 { font-size: 1.4rem; margin-top: 2rem; }
+.sdc2 .a-completer { background: #fff3c4; padding: 0 .3rem; border-radius: 4px; }
