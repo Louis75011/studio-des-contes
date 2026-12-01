@@ -154,3 +154,7 @@
 /* Distribution avec les rôles */
 .sdc2 .distribution { columns: 1; list-style: none; padding-left: 0; }
 .sdc2 .distribution .role { color: var(--doux); font-style: italic; margin-right: .35rem; }
+
+/* Nom du site sur une seule ligne au téléphone */
+.sdc2 .logo { white-space: nowrap; }
+@media (max-width: 400px) { .sdc2 .logo { font-size: 1.1rem; } }

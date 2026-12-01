@@ -9,7 +9,7 @@ Maquettes réalisées par [Arx Systema](https://www.arx-systema.fr) - novembre 2
 | Maquette | Dossier | Style | Adresse Vercel |
 |---|---|---|---|
 | 1 - « Le papier crème » | racine du dépôt | Papier crème, bleu de couverture, Delius et EB Garamond | https://studio-des-contes.vercel.app |
-| 2 - « La veillée » | `v2/` | Nuit bleue et ocre, Fraunces et Nunito, lecteur audio mis en avant | à renseigner à la création du second projet (Root Directory : `v2`) |
+| 2 - « La veillée » | `v2/` | Nuit bleue et ocre, Fraunces et Nunito, lecteur audio mis en avant | https://studio-des-contes-v2.vercel.app (Root Directory : `v2`) |
 
 La maquette 2 reprend les mêmes textes et les mêmes classes ; son style est limité à `.sdc2` pour pouvoir passer dans WordPress sans toucher au thème (voir `v2/WORDPRESS.md`).
 
