@@ -26,15 +26,47 @@ La maquette 2 reprend les mêmes textes et les mêmes classes ; son style est li
 
 Sites statiques, HTML et CSS seuls, sans dépendance ni étape de construction. Polices servies par Bunny Fonts (sans traceur). Déploiement Vercel à chaque poussée sur `main` : un projet par maquette (maquette 1 : racine ; maquette 2 : Root Directory `v2`). La maquette 2 est volontairement non indexée.
 
+## Images intégrées
+
+Sept dessins de Françoise Pichard (extraits du PDF d'impression), en WebP de 900 px, sous 250 Ko, dans `assets/img/` et `v2/assets/img/` :
+
+| Fichier | Page du livre | Emplacement |
+|---|---|---|
+| `vache-village.webp` | 39 | section Le livre |
+| `fermiere-poules.webp` | 7 | galerie |
+| `crapaud-sentier.webp` | 9 | galerie |
+| `vache-etable.webp` | 17 | galerie |
+| `bucheron-ruisseau.webp` | 21 | galerie |
+| `chats-sous-la-table.webp` | 25 | galerie |
+| `poulet-peche.webp` | 31 | galerie |
+
 ## Reste à fournir (emplacements marqués `EMPLACEMENT` dans le code)
 
-- Photos HD : couverture, dos, deux ou trois dessins intérieurs.
-- Extrait audio (30 à 60 s) et épisodes en mp3, convertis depuis les .wav.
+- Couverture HD recto et dos (absente du PDF intérieur).
+- Extrait audio (30 à 60 s) et épisodes en mp3 mono 96 kbit/s, nommés comme les .wav (`00-Prologue.mp3`, `Episode-1.mp3`…), dans `assets/audio/`.
 - Lien de paiement Stripe au nom d'Emmanuelle.
 - Adresse de contact définitive (contact@studiodescontes.fr).
-- Biographie courte, mentions légales, statut, médiateur.
+- Biographie courte, statut, adresse, immatriculation, hébergeur, médiateur.
 - Frais d'envoi à confirmer après pesée du livre (Lettre verte suivie jusqu'à 250 g : 5,74 € en 2026 ; hausse prévue au 1er janvier 2027).
 
-## Règle fixe
+## À confirmer avec Emmanuelle
 
-Les adresses des QR codes imprimés dans le livre ne doivent jamais casser : toute migration commence par leur liste complète, puis des redirections 301 testées une par une.
+- « Alexander Babel », « aux percussions » : le site suit le livre.
+- Phrase sur ses deux fils aînés, voix de Max et Moritz : absente du livre.
+
+## Adresses des QR codes imprimés
+
+Ces adresses vivent sur studiodescontes.fr et ne doivent jamais casser. Toute migration commence par cette liste, puis des redirections 301 testées une par une. Le QR code du dos de couverture n'est pas dans le PDF intérieur : son adresse reste à relever.
+
+| Page | Contenu | Adresse |
+|---|---|---|
+| 5 | Histoire complète | https://www.studiodescontes.fr/wp-content/uploads/2026/05/Total.wav |
+| 6 | Prologue | https://www.studiodescontes.fr/wp-content/uploads/2026/05/00-Prologue.wav |
+| 10 | Épisode 1 | https://www.studiodescontes.fr/wp-content/uploads/2026/05/Episode-1.wav |
+| 14 | Épisode 2 | https://www.studiodescontes.fr/wp-content/uploads/2026/05/Episode-2.wav |
+| 18 | Épisode 3 | https://www.studiodescontes.fr/wp-content/uploads/2026/05/Episode-3.wav |
+| 22 | Épisode 4 | https://www.studiodescontes.fr/wp-content/uploads/2026/05/Episode-4.wav |
+| 28 | Épisode 5 | https://www.studiodescontes.fr/wp-content/uploads/2026/05/Episode-5.wav |
+| 32 | Épisode 6 | https://www.studiodescontes.fr/wp-content/uploads/2026/05/Episode-6.wav |
+| 38 | Épisode 7 | https://www.studiodescontes.fr/wp-content/uploads/2026/05/Episode-7.wav |
+| 44 | Épisode 8 | https://www.studiodescontes.fr/wp-content/uploads/2026/05/Episode-8.wav |
