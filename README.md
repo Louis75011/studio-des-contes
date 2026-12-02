@@ -40,9 +40,12 @@ Sept dessins de Françoise Pichard (extraits du PDF d'impression), en WebP de 90
 | `chats-sous-la-table.webp` | 25 | galerie |
 | `poulet-peche.webp` | 31 | galerie |
 
+Couverture recto : `couverture-max-et-moritz.webp` (scan rogné `max_moritz_rogne_v2.jpg`, 400 × 546 px, taille native, non agrandi), dans le héros des deux maquettes, affichée à 400 px au plus.
+
 ## Reste à fournir (emplacements marqués `EMPLACEMENT` dans le code)
 
-- Couverture HD recto et dos (absente du PDF intérieur).
+- Couverture : dos (absent du PDF intérieur) ; recto en haute définition (300 ppp) pour remplacer le scan actuel de 400 px.
+- Section Libraires et écoles : fiche titre PDF, conditions libraires et écoles, photo et biographie de l'auteur.
 - Extrait audio (30 à 60 s) et épisodes en mp3 mono 96 kbit/s, nommés comme les .wav (`00-Prologue.mp3`, `Episode-1.mp3`…), dans `assets/audio/`.
 - Lien de paiement Stripe au nom d'Emmanuelle.
 - Adresse de contact définitive (contact@studiodescontes.fr).
