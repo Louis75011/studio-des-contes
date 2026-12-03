@@ -51,7 +51,7 @@ Le livre est expédié par La Poste (Lettre verte suivie, France) ; remise en ma
 Aucun emplacement n'est visible sur les pages ; ce qui manque est listé ici (et dans `docs/a-fournir.md` du dépôt WordPress).
 
 - Couverture : dos (absent du PDF intérieur) ; recto en haute définition (300 ppp) pour remplacer le scan actuel de 400 px.
-- Libraires et écoles : fiche titre PDF ; adresses des deux librairies.
+- Libraires et écoles : adresses des deux librairies (la fiche titre PDF v2 est en ligne : `assets/fiche-titre-max-et-moritz.pdf`).
 - Extraits audio : Emmanuelle choisira les siens. Les extraits actuels (épisodes 1 à 3 affichés) commencent 10 s après le début de l'épisode : coupés à l'extraction, à refaire.
 - Lien de paiement Stripe au nom d'Emmanuelle.
 - Adresse de contact définitive (contact@studiodescontes.fr) à créer.
@@ -60,7 +60,7 @@ Aucun emplacement n'est visible sur les pages ; ce qui manque est listé ici (et
 
 ## À confirmer avec Emmanuelle
 
-- Musique : composée et interprétée par Augustin Maurs seul (violoncelle, piano, percussions) ? Le livre cite aussi Michael Wilhelmi au piano et Alexander Babel aux percussions.
+- Musique : instrument exact d'Alexander Babel (percussions, xylophone ?) à confirmer. Le site suit le livre : composée par Augustin Maurs, interprétée par Augustin Maurs au violoncelle, Michael Wilhelmi au piano et Alexander Babel aux percussions.
 
 ## Adresses des QR codes imprimés
 

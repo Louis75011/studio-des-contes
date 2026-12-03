@@ -180,7 +180,7 @@ section { padding: clamp(2.5rem, 6vw, 4.5rem) 0; }
 .dessin img, .galerie img { width: 100%; height: auto; border-radius: var(--rayon); background: #fff; }
 .dessin figcaption { font-size: .95rem; color: var(--doux); font-style: italic; text-align: center; margin-top: .5rem; }
 .titre-galerie { margin-top: 2.8rem; }
-.galerie { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; align-items: center; }
+.galerie { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; align-items: center; }
 @media (max-width: 760px) { .galerie { grid-template-columns: repeat(2, 1fr); gap: .7rem; } }
 
 /* Distribution avec les rôles */

@@ -148,7 +148,7 @@
 .sdc2 .dessin img, .sdc2 .galerie img { width: 100%; height: auto; border-radius: var(--rayon); background: #fff; }
 .sdc2 .dessin figcaption { font-size: .95rem; color: var(--doux); font-style: italic; text-align: center; margin-top: .5rem; }
 .sdc2 .titre-galerie { margin-top: 2.8rem; }
-.sdc2 .galerie { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; align-items: center; }
+.sdc2 .galerie { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; align-items: center; }
 @media (max-width: 760px) { .sdc2 .galerie { grid-template-columns: repeat(2, 1fr); gap: .7rem; } }
 
 /* Distribution avec les rôles */
