@@ -180,3 +180,5 @@ html { scroll-padding-top: 5rem; }
 .sdc2 .musique { font-style: italic; }
 /* Standalone mockup: no default page margin around the sticky header */
 body { margin: 0; }
+/* Room for the sway on small screens */
+@media (max-width: 860px) { .sdc2 .couverture-livre { width: 88% !important; } }
