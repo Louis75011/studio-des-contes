@@ -1,5 +1,7 @@
 # Studio des contes
 
+> Archivé le 03/12/2026 : le site de référence est studiodescontes.fr (WordPress), sauvegardé sur GitLab arx-systema/studio-des-contes.
+
 Site du **Studio des contes** pour le livre *En chemin avec Max et Moritz*, fiction radiophonique d'Emmanuelle Maurs d'Incamps (libre adaptation de Wilhelm Busch, dessins de Françoise Pichard, musique d'Augustin Maurs).
 
 Maquettes réalisées par [Arx Systema](https://www.arx-systema.fr) - novembre 2026.
