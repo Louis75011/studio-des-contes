@@ -33,11 +33,11 @@
 .sdc2 .etroit { width: min(760px, 92%); margin: 0 auto; }
 
 /* Bandeau */
-.sdc2 .bandeau { background: var(--ocre); color: var(--nuit); text-align: center; font-weight: 700; font-size: .95rem; padding: .5rem 1rem; }
-.sdc2 .bandeau a { color: var(--nuit); text-decoration-thickness: 2px; }
+.sdc2 .bandeau { background: #e2eae7; color: #2f4f4a; text-align: center; font-weight: 700; font-size: .95rem; padding: .5rem 1rem; }
+.sdc2 .bandeau a { color: #2f4f4a; text-decoration-thickness: 2px; }
 
 /* En-tête (sur fond nuit) */
-.sdc2 .entete { position: sticky; top: 0; z-index: 10; background: rgba(20, 24, 58, .96); backdrop-filter: blur(6px); }
+.sdc2 .entete { position: sticky; top: 0; z-index: 10; background: var(--nuit); box-shadow: 0 2px 10px rgba(0,0,0,.25); }
 .sdc2 .entete .conteneur { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .75rem 0; }
 .sdc2 .logo { font-family: var(--titre); font-weight: 700; font-size: 1.3rem; color: var(--lune); text-decoration: none; display: flex; align-items: center; gap: .5rem; }
 .sdc2 .logo span { color: var(--ocre); }
@@ -158,3 +158,25 @@
 /* Nom du site sur une seule ligne au téléphone */
 .sdc2 .logo { white-space: nowrap; }
 @media (max-width: 400px) { .sdc2 .logo { font-size: 1.1rem; } }
+
+/* ---- Feedback of 3 Dec 2026 ---- */
+.sdc2 .bandeau[hidden] { display: none; }
+html { scroll-padding-top: 5rem; }
+.sdc2 .couverture-livre { transform-origin: 50% 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  .sdc2 .couverture-livre { animation: balancement 7s ease-in-out infinite; }
+}
+@keyframes balancement {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-2deg); }
+  75% { transform: rotate(2deg); }
+}
+.sdc2 .fiction { max-width: 760px; margin-left: auto; margin-right: auto; color: var(--texte); }
+.sdc2 .fond-nuit .fiction h3 { color: var(--nuit); }
+.sdc2 .atouts { list-style: none; padding: 0; margin: 0; display: grid; gap: .7rem; }
+.sdc2 .atouts li { display: flex; gap: .8rem; align-items: baseline; }
+.sdc2 .atouts li span { font-size: 1.3rem; flex: 0 0 1.8rem; text-align: center; }
+.sdc2 .extraits { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.sdc2 .musique { font-style: italic; }
+/* Standalone mockup: no default page margin around the sticky header */
+body { margin: 0; }

@@ -31,7 +31,18 @@
     </div>
   </header>
   <main>
-    <div class="bandeau">🎄 Une idée de cadeau pour Noël : envoi par La Poste ou remise en main propre en Île-de-France - <a href="#commander">commander le livre</a></div>
+    <div class="bandeau" id="bandeau-noel" hidden>🎄 Une idée de cadeau pour Noël : envoi par La Poste ou remise en main propre à Paris - <a href="#commander">commander le livre</a></div>
+  <script>
+    /* Christmas banner: shown every year from DEBUT to FIN inclusive (month 1-12, day). */
+    (function () {
+      var DEBUT = { mois: 11, jour: 24 };
+      var FIN = { mois: 12, jour: 25 };
+      var d = new Date(), m = d.getMonth() + 1, j = d.getDate();
+      var apres = m > DEBUT.mois || (m === DEBUT.mois && j >= DEBUT.jour);
+      var avant = m < FIN.mois || (m === FIN.mois && j <= FIN.jour);
+      if (apres && avant) document.getElementById('bandeau-noel').hidden = false;
+    })();
+  </script>
 
     <!-- Héros -->
     <section class="heros">
@@ -39,8 +50,8 @@
         <div>
           <p class="surtitre">Fiction radiophonique · enfants de 2 à 8 ans</p>
           <h1>En chemin avec <em>Max et Moritz</em></h1>
-          <p class="accroche">Le livre qu'on lit le soir, et qu'on écoute les yeux fermés : 33 minutes d'aventures, dix comédiens, une musique originale, un QR code à chaque chapitre.</p>
-          <p>Libre adaptation de l'œuvre de Wilhelm Busch, par Emmanuelle Maurs d'Incamps. Dessins de Françoise Pichard.</p>
+          <p class="accroche">Un livre illustré à lire et à écouter.</p>
+          <p>Libre adaptation de l'œuvre de Wilhelm Busch, par Emmanuelle Maurs d'Incamps. Dessins de Françoise Pichard. Musique originale composée et interprétée par Augustin Maurs.</p>
           <p class="prix"><strong>12 €</strong> TTC, frais d'envoi en sus</p>
           <div class="actions">
             <a class="bouton" href="#commander">Commander le livre</a>
@@ -48,7 +59,7 @@
           </div>
         </div>
         <div>
-          <img src="/assets/img/couverture-max-et-moritz.webp" width="400" height="546" fetchpriority="high" decoding="async" style="display:block; width:100%; max-width:400px; height:auto; margin:0 auto; border-radius:8px 20px 20px 8px; box-shadow:0 24px 50px rgba(0,0,0,.45); transform:rotate(2.5deg)" alt="Couverture du livre « En chemin avec Max et Moritz », une fiction radiophonique réalisée par Emmanuelle Maurs d'Incamps : sur un pont scié, deux garçons rient tandis qu'un homme tombe dans le ruisseau, entre une grenouille et des poissons.">
+          <img src="/assets/img/couverture-max-et-moritz.webp" class="couverture-livre" width="400" height="546" fetchpriority="high" decoding="async" style="display:block; width:100%; max-width:400px; height:auto; margin:0 auto; border-radius:8px 20px 20px 8px; box-shadow:0 24px 50px rgba(0,0,0,.45)" alt="Couverture du livre « En chemin avec Max et Moritz », une fiction radiophonique réalisée par Emmanuelle Maurs d'Incamps : sur un pont scié, deux garçons rient tandis qu'un homme tombe dans le ruisseau, entre une grenouille et des poissons.">
         </div>
       </div>
     </section>
@@ -59,7 +70,7 @@
         <div>
           <p class="surtitre" style="color:#c46a3a">Le livre</p>
           <h2>Un livre à lire, à regarder et à écouter</h2>
-          <p>Max et Moritz sont deux garnements que rien n'arrête : une planche sciée, une vache échappée, des poissons étonnés… Leurs farces, nées sous la plume de Wilhelm Busch au XIXe siècle, reprennent vie dans une adaptation tendre et pleine d'entrain.</p>
+          <p>Max et Moritz sont deux garnements que rien n'arrête : une planche sciée, une vache échappée, des poules affolées… Leurs farces, nées sous la plume de Wilhelm Busch au XIXe siècle, reprennent vie dans une adaptation tendre et pleine d'entrain.</p>
           <p>Le livre réunit le texte de chaque épisode et les dessins à l'aquarelle de Françoise Pichard. Un bel objet sans écran, qui se partage en famille, en classe ou en voiture.</p>
         </div>
         <figure class="dessin">
@@ -71,9 +82,7 @@
         <h3 class="titre-galerie">Quelques dessins de Françoise Pichard</h3>
         <div class="galerie">
           <img src="/assets/img/fermiere-poules.webp" width="888" height="900" loading="lazy" decoding="async" alt="La fermière trébuche au milieu des poules affolées et des œufs cassés pendant que les deux garçons s'enfuient du poulailler.">
-          <img src="/assets/img/crapaud-sentier.webp" width="900" height="895" loading="lazy" decoding="async" alt="Sur un sentier bordé d'arbres, les deux garçons s'approchent d'un gros crapaud.">
           <img src="/assets/img/vache-etable.webp" width="900" height="884" loading="lazy" decoding="async" alt="Dans l'étable, la vache rue et renverse un garçon et son seau dans la paille.">
-          <img src="/assets/img/bucheron-ruisseau.webp" width="874" height="900" loading="lazy" decoding="async" alt="Le pont scié cède : un homme tombe dans le ruisseau en éclaboussant poissons et grenouille, tandis que les deux garçons rient, la scie à la main.">
           <img src="/assets/img/chats-sous-la-table.webp" width="900" height="896" loading="lazy" decoding="async" alt="Dans une salle remplie de chats, deux hommes discutent pendant que les garçons se cachent sous la table.">
           <img src="/assets/img/poulet-peche.webp" width="886" height="900" loading="lazy" decoding="async" alt="Avec une canne à pêche, les deux garçons attrapent un poulet rôti par la fenêtre, sous l'œil d'un petit chien.">
         </div>
@@ -90,10 +99,15 @@
           <li><strong>Écouter</strong>L'épisode démarre aussitôt : dix comédiens, une musique originale composée par Augustin Maurs.</li>
           <li><strong>Suivre du doigt</strong>L'enfant lit le texte et regarde les dessins en même temps, ou écoute seul, le soir.</li>
         </ol>
-        <div class="grille-3" style="margin-top:2.5rem">
-          <div class="carte"><div class="pastille">🎧</div><h3>33 minutes d'écoute</h3><p>Une fiction en plusieurs épisodes, d'une traite ou chapitre par chapitre.</p></div>
-          <div class="carte"><div class="pastille">🎻</div><h3>Une musique originale</h3><p>Violoncelle, piano et percussions.</p></div>
-          <div class="carte"><div class="pastille">📱</div><h3>Sans application</h3><p>Aucune inscription : le lien s'ouvre directement.</p></div>
+        <div class="carte fiction" style="margin-top:2.5rem">
+          <h3>Une fiction radiophonique</h3>
+          <ul class="atouts">
+            <li><span aria-hidden="true">🎧</span> 33 minutes en plusieurs épisodes, à écouter d'une traite ou chapitre par chapitre</li>
+            <li><span aria-hidden="true">🎭</span> Dix comédiens</li>
+            <li><span aria-hidden="true">🎻</span> Une musique originale composée et interprétée par Augustin Maurs (violoncelle, piano, percussions)</li>
+            <li><span aria-hidden="true">🎨</span> Les dessins de Françoise Pichard</li>
+            <li><span aria-hidden="true">📱</span> Un QR code par chapitre : l'épisode démarre sans application ni inscription</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -101,14 +115,13 @@
     <!-- Extrait -->
     <section id="ecouter">
       <div class="etroit">
-        <h2>Écoutez les premières secondes</h2>
+        <h2>Écoutez un extrait</h2>
         <p>Avant de l'offrir, découvrez le ton de l'histoire et la voix des comédiens.</p>
-        <div class="lecteur">
-          <strong>Extrait - début du premier épisode</strong>
-          <!-- EMPLACEMENT : extrait mp3 léger (30 à 60 s), converti depuis le .wav d'origine -->
-          <audio controls preload="none"></audio>
-          <p class="note">Extrait en préparation : il sera mis en ligne dès réception des fichiers audio.</p>
-        </div>
+        <ol class="extraits">
+          <li class="lecteur"><strong>Épisode 1 - À la maison, chez le grand-père</strong><audio controls preload="none" src="https://www.studiodescontes.fr/wp-content/uploads/studio-audio/extraits/Episode-1-extrait.mp3"></audio></li>
+          <li class="lecteur"><strong>Épisode 2 - À l'étable</strong><audio controls preload="none" src="https://www.studiodescontes.fr/wp-content/uploads/studio-audio/extraits/Episode-2-extrait.mp3"></audio></li>
+          <li class="lecteur"><strong>Épisode 3 - En route pour retrouver Renate</strong><audio controls preload="none" src="https://www.studiodescontes.fr/wp-content/uploads/studio-audio/extraits/Episode-3-extrait.mp3"></audio></li>
+        </ol>
         <p class="note" style="margin-top:1rem">Vous avez déjà le livre ? Les épisodes complets s'écoutent en scannant les QR codes imprimés dans ses pages.</p>
       </div>
     </section>
@@ -117,10 +130,10 @@
     <section id="equipe" class="fond-lune">
       <div class="conteneur grille-2">
         <div>
-          <h2>Une histoire de famille et de comédiens</h2>
-          <p><strong>Emmanuelle Maurs d'Incamps</strong>, auteur, signe le scénario et la réalisation. Pour l'enregistrement, elle a réuni dix comédiens professionnels ; les voix de Max et Moritz sont celles de ses deux fils aînés, enregistrés lorsqu'ils étaient enfants.</p>
-          <p>Les dessins sont de <strong>Françoise Pichard</strong>, la musique originale d'<strong>Augustin Maurs</strong>.</p>
+          <h2>L'équipe</h2>
           <p><strong>Emmanuelle Maurs d'Incamps</strong>, technicienne et réalisatrice d'émissions sur France Musique, s'émerveille depuis toujours de la faculté des sons à nous plonger immédiatement dans l'atmosphère d'une émission, d'un documentaire ou d'un conte. Elle se fait une joie d'illustrer, avec moult bruitages et une musique composée sur mesure par Augustin Maurs, les dialogues des comédiens de cette adaptation de l'œuvre de Wilhelm Busch, dont elle a écrit le scénario.</p>
+          <p>Les dessins sont de <strong>Françoise Pichard</strong>.</p>
+          <p class="musique">La musique originale est composée et interprétée par <strong>Augustin Maurs</strong>.</p>
         </div>
         <div class="carte">
           <h3>Distribution, par ordre d'apparition</h3>
@@ -136,8 +149,6 @@
             <li><span class="role">Le crieur public</span> Paul Jeanson</li>
             <li><span class="role">Maître Lämpel</span> Jean-Pierre Derrien</li>
           </ul>
-          <h3 style="margin-top:1.2rem">Musique</h3>
-          <p>Composée par Augustin Maurs. Interprétée par Augustin Maurs au violoncelle, Michael Wilhelmi au piano et Alexander Babel aux percussions.</p>
         </div>
       </div>
     </section>
@@ -151,26 +162,26 @@
             <h3>📮 Recevoir le livre par La Poste</h3>
             <table class="tableau-prix">
               <tr><td>En chemin avec Max et Moritz</td><td>12,00 €</td></tr>
-              <tr><td>Envoi en Lettre verte suivie (France), à confirmer après pesée</td><td>5,74 €</td></tr>
+              <tr><td>Envoi en Lettre verte suivie (France)</td><td>5,74 €</td></tr>
               <tr class="total"><td>Total</td><td>17,74 €</td></tr>
             </table>
-            <p class="note">Paiement sécurisé par carte bancaire. Le livre est expédié par l'auteur elle-même, avec un numéro de suivi.</p>
+            <p class="note">Paiement sécurisé par carte bancaire. Le livre est expédié par La Poste.</p>
             <div class="actions">
               <!-- EMPLACEMENT : lien de paiement Stripe au nom d'Emmanuelle -->
               <a class="bouton nuit" href="#commander" aria-disabled="true" title="Lien de paiement en cours de création">Acheter - 17,74 €</a>
             </div>
-            <p class="note">Plusieurs exemplaires ou envoi hors de France ? <a href="#contact">Écrivez-nous</a>.</p>
+            <p>Vous en voulez plusieurs (école, kermesse, cadeaux) ? Les tarifs se définissent ensemble : <a href="mailto:contact@studiodescontes.fr">parlons-en !</a></p>
+            <p class="note">Envoi hors de France ? <a href="mailto:contact@studiodescontes.fr">Écrivez-nous</a>.</p>
           </div>
           <div style="display:grid; gap:1.5rem; align-content:start">
             <div class="carte">
-              <h3>🤝 En Île-de-France</h3>
-              <p>Vous habitez la région ? Nous pouvons vous apporter le livre en main propre, sans frais d'envoi.</p>
+              <h3>🤝 À Paris</h3>
+              <p>Vous êtes à Paris ? Nous pouvons vous remettre le livre en main propre, sans frais d'envoi.</p>
               <a class="bouton nuit petit" href="#contact">Demander une remise en main propre</a>
             </div>
             <div class="carte">
               <h3>📚 En librairie</h3>
-              <p>Le livre est aussi en vente chez notre libraire. De passage ? Il vous y attend.</p>
-              <!-- Ne pas nommer la librairie (choix d'Emmanuelle) -->
+              <p>Le livre peut aussi se commander à la Librairie Duquesne et à la Librairie du Logos, à Paris.</p>
             </div>
           </div>
         </div>
@@ -195,18 +206,12 @@
             <li><strong>Musique :</strong> Augustin Maurs</li>
           </ul>
           <div class="actions">
-            <!-- EMPLACEMENT : fiche titre PDF (à fournir par Emmanuelle), par exemple /assets/fiche-titre-max-et-moritz.pdf -->
-            <a class="bouton clair petit" href="#professionnels" aria-disabled="true" title="Fiche titre en préparation">Fiche titre (PDF)</a>
             <a class="bouton clair petit" href="#ecouter">Écouter l'extrait</a>
           </div>
         </div>
         <div>
           <h3>Conditions pour les libraires et les écoles</h3>
-          <!-- EMPLACEMENT : conditions libraires et écoles (remise libraire, dépôt-vente, commandes groupées, frais d'envoi), à valider avec Emmanuelle -->
-          <p class="note">Conditions en cours de préparation : remise libraire, commandes groupées pour les classes et frais d'envoi seront précisés ici.</p>
-          <h3>L'auteur</h3>
-          <!-- EMPLACEMENT : photo d'Emmanuelle Maurs d'Incamps (portrait, droits d'usage accordés) -->
-          <p><strong>Emmanuelle Maurs d'Incamps</strong>, technicienne et réalisatrice d'émissions sur France Musique, s'émerveille depuis toujours de la faculté des sons à nous plonger immédiatement dans l'atmosphère d'une émission, d'un documentaire ou d'un conte. Elle se fait une joie d'illustrer, avec moult bruitages et une musique composée sur mesure par Augustin Maurs, les dialogues des comédiens de cette adaptation de l'œuvre de Wilhelm Busch, dont elle a écrit le scénario.</p>
+          <p>Remise libraire, commandes groupées pour les classes, rencontres : les conditions se définissent ensemble. <a href="mailto:contact@studiodescontes.fr">Écrivez-nous</a>.</p>
           <div class="actions">
             <a class="bouton ocre" href="#contact">Prendre contact</a>
           </div>
@@ -219,9 +224,7 @@
       <div class="etroit">
         <h2>Nous écrire</h2>
         <p>Une question, une commande groupée, une remise en main propre ? Écrivez à :</p>
-        <!-- EMPLACEMENT : adresse définitive (contact@studiodescontes.fr à créer) -->
         <p><a class="bouton nuit" href="mailto:contact@studiodescontes.fr">contact@studiodescontes.fr</a></p>
-        <p class="note">Adresse de contact en cours de création.</p>
       </div>
     </section>
   </main>

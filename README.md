@@ -17,7 +17,7 @@ La maquette 2 reprend les mêmes textes et les mêmes classes ; son style est li
 
 | Page | Rôle |
 |---|---|
-| `/` | Vitrine du livre : bandeau Noël, présentation, extrait audio, équipe, commande, libraires et écoles, contact |
+| `/` | Vitrine du livre : bandeau Noël (du 24/11 au 25/12), présentation, extraits audio, équipe, commande, libraires et écoles, contact |
 | `/ecouter` | Épisodes complets pour les lecteurs du livre (non indexée) |
 | `/mentions-legales` | Mentions légales (à compléter) |
 | `/conditions-de-vente` | Conditions de vente (provisoires) |
@@ -42,20 +42,25 @@ Sept dessins de Françoise Pichard (extraits du PDF d'impression), en WebP de 90
 
 Couverture recto : `couverture-max-et-moritz.webp` (scan rogné `max_moritz_rogne_v2.jpg`, 400 × 546 px, taille native, non agrandi), dans le héros des deux maquettes, affichée à 400 px au plus.
 
-## Reste à fournir (emplacements marqués `EMPLACEMENT` dans le code)
+## Livraison et vente
+
+Le livre est expédié par La Poste (Lettre verte suivie, France) ; remise en main propre possible à Paris. Plusieurs exemplaires (école, kermesse, cadeaux) : tarifs définis ensemble, via contact@studiodescontes.fr. Le livre peut aussi se commander à la Librairie Duquesne et à la Librairie du Logos, à Paris.
+
+## Reste à fournir
+
+Aucun emplacement n'est visible sur les pages ; ce qui manque est listé ici (et dans `docs/a-fournir.md` du dépôt WordPress).
 
 - Couverture : dos (absent du PDF intérieur) ; recto en haute définition (300 ppp) pour remplacer le scan actuel de 400 px.
-- Section Libraires et écoles : fiche titre PDF, conditions libraires et écoles, photo et biographie de l'auteur.
-- Extrait audio (30 à 60 s) et épisodes en mp3 mono 96 kbit/s, nommés comme les .wav (`00-Prologue.mp3`, `Episode-1.mp3`…), dans `assets/audio/`.
+- Libraires et écoles : fiche titre PDF ; adresses des deux librairies.
+- Extraits audio : Emmanuelle choisira les siens. Les extraits actuels (épisodes 1 à 3 affichés) commencent 10 s après le début de l'épisode : coupés à l'extraction, à refaire.
 - Lien de paiement Stripe au nom d'Emmanuelle.
-- Adresse de contact définitive (contact@studiodescontes.fr).
-- Biographie courte, statut, adresse, immatriculation, hébergeur, médiateur.
+- Adresse de contact définitive (contact@studiodescontes.fr) à créer.
+- Médiateur de la consommation ; délai d'expédition.
 - Frais d'envoi à confirmer après pesée du livre (Lettre verte suivie jusqu'à 250 g : 5,74 € en 2026 ; hausse prévue au 1er janvier 2027).
 
 ## À confirmer avec Emmanuelle
 
-- « Alexander Babel », « aux percussions » : le site suit le livre.
-- Phrase sur ses deux fils aînés, voix de Max et Moritz : absente du livre.
+- Musique : composée et interprétée par Augustin Maurs seul (violoncelle, piano, percussions) ? Le livre cite aussi Michael Wilhelmi au piano et Alexander Babel aux percussions.
 
 ## Adresses des QR codes imprimés
 
